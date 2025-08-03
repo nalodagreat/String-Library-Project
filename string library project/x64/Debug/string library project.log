@@ -1,0 +1,20 @@
+﻿  string library project.cpp
+C:\Users\pc\source\repos\string library project\string library project\clsString.h(38,25): warning C4267: 'return': conversione da 'size_t' a 'short'. Possibile perdita di dati.
+  (compilazione del file di origine 'string%20library%20project.cpp')
+  
+C:\Users\pc\source\repos\string library project\string library project\clsString.h(43,29): warning C4267: 'return': conversione da 'size_t' a 'short'. Possibile perdita di dati.
+  (compilazione del file di origine 'string%20library%20project.cpp')
+  
+C:\Users\pc\source\repos\string library project\string library project\clsString.h(55,30): warning C4267: '=': conversione da 'size_t' a 'short'. Possibile perdita di dati.
+  (compilazione del file di origine 'string%20library%20project.cpp')
+  
+C:\Users\pc\source\repos\string library project\string library project\clsString.h(192,29): warning C4267: 'return': conversione da 'size_t' a 'short'. Possibile perdita di dati.
+  (compilazione del file di origine 'string%20library%20project.cpp')
+  
+C:\Users\pc\source\repos\string library project\string library project\clsString.h(323,30): warning C4267: '=': conversione da 'size_t' a 'short'. Possibile perdita di dati.
+  (compilazione del file di origine 'string%20library%20project.cpp')
+  
+C:\Users\pc\source\repos\string library project\string library project\clsString.h(371,22): warning C4267: 'inizializzazione': conversione da 'size_t' a 'short'. Possibile perdita di dati.
+  (compilazione del file di origine 'string%20library%20project.cpp')
+  
+  string library project.vcxproj -> C:\Users\pc\source\repos\string library project\x64\Debug\string library project.exe
